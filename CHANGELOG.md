@@ -9,7 +9,7 @@
 - Added a Space choice when creating tags and channels, and show each one's Space in the lists.
 - Updated the extension icon to the new Notaday app icon.
 
-## [Store Review Updates] - {PR_MERGE_DATE}
+## [Store Review Updates] - 2026-05-27
 
 - Updated metadata screenshots to use a consistent Raycast Window Capture appearance.
 - Replaced separate command icons with the shared black Notaday.
@@ -17,7 +17,7 @@
 - Marked backlog entries in Search Entries and sorted them below active entries.
 - Updated entry type labels in Search Entries to use title case, such as `Task` and `Routine`.
 
-## [Initial Release] - {PR_MERGE_DATE}
+## [Initial Release] - 2026-05-27
 
 - Added commands to search open Notaday entries and create new tasks or routines.
 - Added entry editing for title, description, type, due date, channel, and tags.
